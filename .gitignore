@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Données (trop volumineuses, téléchargées par le notebook)
+*.parquet
+*.zip
+data/
+# Secrets
+.env
