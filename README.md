@@ -46,13 +46,14 @@ Graphe final : 350 aéroports, 6927 routes.
 ## Exploration
 
 ![Retard par compagnie](images/02_retard_compagnies.png)
-[Une phrase d'interprétation : quelle compagnie est la plus ponctuelle ?]
+[Alaska Airlines (AS) est la compagnie la plus ponctuelle, avec en moyenne 4.8 minutes de retard à l'arrivée, contre 8.5 minutes de retard pour l'ensemble des compagnies. À l'opposé, PSA Airlines (OH) affiche le retard moyen le plus élevé (17.3 minutes de retard).]
 
 ![Heatmap compagnie x mois](images/03_heatmap_compagnie_mois.png)
-[Une phrase : quels mois sont les plus critiques ?]
+[Les mois les plus critiques sont juillet (17.3 minutes de retard en moyenne) et juin (15.6 minutes de retard), tandis que septembre est le mois le plus calme (2.3 minutes de retard).]
 
 ![Carte des routes](images/06_carte_routes.png)
-[Une phrase : structure en hubs autour de ATL, ORD, DFW...]
+[Le cluster des grands hubs (cluster 0) regroupe 110 aéroports, soit 31 % des aéroports, mais concentre 93 % des départs.
+À eux seuls, les 10 premiers aéroports (ORD, DEN, ATL, DFW, PHX, CLT, LAX, LAS, SEA, MCO) représentent 34 % du trafic.]
 
 ## Clustering
 
@@ -64,10 +65,15 @@ et le score de silhouette (0,374).
 ![Coude et silhouette](images/09_coude_silhouette.png)
 ![Profils des clusters](images/11_profils_clusters.png)
 
+
 | Cluster | Nom donné | Caractéristiques |
 |---|---|---|
-| 0 | [Grands hubs] | [Trafic et degré très élevés] |
-| 1 | [...] | [...] |
+| 0 | Grands hubs | 110 aéroports ; trafic très élevé (57869 départs/an en moyenne) ; 53 destinations ; distance moyenne 995 miles ; retard moyen 8.5 min. Exemples : ORD, DEN, ATL |
+| 1 | Petits aéroports régionaux | 109 aéroports ; trafic faible (822 départs/an en moyenne) ; 1 destinations ; distance moyenne 277 miles ; retard moyen 9.3 min. Exemples : ITO, CRW, CPR |
+| 2 | Aéroports à retards élevés | 4 aéroports ; trafic faible (1724 départs/an en moyenne) ; 3 destinations ; distance moyenne 410 miles ; retard moyen 146.3 min. Exemples : GJT, CLL, ACT |
+| 3 | Petits aéroports régionaux | 127 aéroports ; trafic moyen (3240 départs/an en moyenne) ; 8 destinations ; distance moyenne 786 miles ; retard moyen 13.1 min. Exemples : HPN, GSO, MAF |
+
+
 
 ### DBSCAN
 350 aéroports atypiques détectés (étiquette -1), par exemple [...].
@@ -106,6 +112,4 @@ pondéré par le nombre de vols.
 
 ## Auteur
 Said Mazzi – Data Analyst (AJC Formation)
-[Email](mailto:saidmazzi@yahoo.fr)
-Said Mazzi – Data Analyst en formation (AJC Formation)
-[LinkedIn](VOTRE_LIEN) · [Email](mailto:VOTRE_EMAIL)
+ [Email](saidmazzi@yahoo.fr)
